@@ -1,0 +1,37 @@
+{
+  "output_file": "wordlist_tech.txt",
+  "output_format": "txt",
+  "deduplicate": true,
+  "min_length": 5,
+  "max_length": 25,
+  "max_words": 2000000,
+  "batch_size": 200000,
+  "generator": {
+    "enabled": true,
+    "model": "gpt-3.5-turbo",
+    "temperature": 0.8,
+    "max_tokens": 3000
+  },
+  "mutations": {
+    "leet_enabled": true,
+    "leet_max_replacements": 8,
+    "case_enabled": true,
+    "case_max_variations": 5,
+    "phonetic_enabled": true,
+    "keyboard_enabled": true,
+    "special_char_enabled": true,
+    "special_char_positions": ["left", "right", "both"],
+    "special_char_count": 3
+  },
+  "languages": ["en"],
+  "include_numbers": true,
+  "include_special_chars": true,
+  "threads": 8,
+  "gpu_enabled": false,
+  "cache_enabled": true,
+  "industry": "tech",
+  "company_name": "TechCorp",
+  "target_type": "corporate",
+  "use_ai": true,
+  "ai_provider": "openai"
+}

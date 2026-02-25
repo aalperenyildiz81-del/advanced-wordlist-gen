@@ -1,0 +1,38 @@
+{
+  "output_file": "wordlist.txt",
+  "output_format": "txt",
+  "deduplicate": true,
+  "min_length": 4,
+  "max_length": 20,
+  "max_words": 1000000,
+  "batch_size": 100000,
+  "generator": {
+    "enabled": true,
+    "model": "gpt-3.5-turbo",
+    "temperature": 0.7,
+    "max_tokens": 2000
+  },
+  "mutations": {
+    "leet_enabled": true,
+    "leet_max_replacements": 5,
+    "case_enabled": true,
+    "case_max_variations": 3,
+    "phonetic_enabled": false,
+    "keyboard_enabled": true,
+    "special_char_enabled": true,
+    "special_char_positions": ["left", "right", "random"],
+    "special_char_count": 2
+  },
+  "languages": ["en", "tr"],
+  "include_numbers": true,
+  "include_special_chars": true,
+  "threads": 4,
+  "gpu_enabled": false,
+  "cache_enabled": true,
+  "industry": null,
+  "company_name": null,
+  "target_type": "general",
+  "openai_api_key": null,
+  "use_ai": false,
+  "ai_provider": "openai"
+}
